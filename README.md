@@ -285,15 +285,9 @@ Dataset file: `weightlifting_721_workouts.csv`.
 
 **Attribution to complete before publishing this README:**
 
-- Original dataset page: add the source URL.
-- Dataset creator: add the original author or publisher.
-- Dataset license: add the exact license and any required attribution.
+- Original dataset page:(https://www.kaggle.com/datasets/joep89/weightlifting).
 
 The dataset's license is separate from the application code's license. Public availability alone does not establish redistribution permissions.
-
-## Code license
-
-Consult a `LICENSE` file in the repository, if one is provided. This README does not assign a license to the project.
 
 ## Author
 
